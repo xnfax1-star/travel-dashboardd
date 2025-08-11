@@ -1,0 +1,652 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2820
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx566\tx1133\tx1700\tx2267\tx2834\tx3401\tx3968\tx4535\tx5102\tx5669\tx6236\tx6803\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 <!DOCTYPE html>\
+<html lang="ar" dir="rtl">\
+<head>\
+  <meta charset="UTF-8" />\
+  <meta name="viewport" content="width=device-width, initial-scale=1" />\
+  <title>\uc0\u1604 \u1608 \u1581 \u1577  \u1581 \u1587 \u1576 \u1577  \u1575 \u1604 \u1587 \u1601 \u1585 </title>\
+  <style>\
+    :root\{\
+      --bg:#0f172a;/* slate-900 */\
+      --card:#111827ee;/* gray-900 */\
+      --muted:#94a3b8;/* slate-400 */\
+      --text:#e5e7eb;/* gray-200 */\
+      --accent:#22d3ee;/* cyan-400 */\
+      --accent2:#a3e635;/* lime-400 */\
+      --danger:#ef4444;/* red-500 */\
+      --ok:#22c55e;/* green-500 */\
+      --shadow: 0 10px 30px rgba(0,0,0,.35);\
+      --radius: 16px;\
+    \}\
+    *\{box-sizing:border-box\}\
+    html,body\{height:100%\}\
+    body\{margin:0;background:linear-gradient(135deg,#0b1224 0%,#0f172a 40%,#0b1224 100%);color:var(--text);font-family: system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans", Tahoma, Arial;\}\
+    .container\{max-width:1100px;margin:24px auto;padding:16px\}\
+    .header\{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:16px\}\
+    h1\{font-weight:800;letter-spacing:.2px;margin:0;font-size:clamp(20px,3vw,28px)\}\
+    .controls\{display:flex;flex-wrap:wrap;gap:10px;align-items:center\}\
+    .card\{background:var(--card);border:1px solid rgba(255,255,255,.06);box-shadow:var(--shadow);border-radius:var(--radius);padding:16px\}\
+    .grid\{display:grid;gap:12px\}\
+    .grid.cols-2\{grid-template-columns:1fr 1fr\}\
+    @media (max-width:860px)\{.grid.cols-2\{grid-template-columns:1fr\}\}\
+    label\{font-size:13px;color:var(--muted)\}\
+    input,select,button,textarea\{border-radius:12px;border:1px solid rgba(255,255,255,.08);background:#0b1224;color:var(--text);padding:10px 12px;font-size:14px\}\
+    input:focus,select:focus,textarea:focus\{outline:2px solid var(--accent);outline-offset:1px\}\
+    button\{cursor:pointer;background:linear-gradient(135deg, #1f9dbe, #22d3ee 70%);color:#00212a;border:0;font-weight:700\}\
+    button.secondary\{background:#0b1224;color:var(--text);border:1px solid rgba(255,255,255,.12)\}\
+    button.danger\{background:var(--danger);color:white\}\
+    .pill\{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border-radius:999px;background:#0b1224;border:1px solid rgba(255,255,255,.08);color:var(--muted);font-size:12px\}\
+    .section-title\{display:flex;align-items:center;justify-content:space-between;margin:4px 0 10px\}\
+    .section-title h2\{margin:0;font-size:18px\}\
+    table\{width:100%;border-collapse:collapse\}\
+    th,td\{border-bottom:1px dashed rgba(255,255,255,.1);padding:8px;text-align:right\}\
+    th\{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.5px\}\
+    tfoot td\{font-weight:800\}\
+    .badge\{padding:4px 8px;border-radius:8px;font-size:12px;background:#0b1224;border:1px solid rgba(255,255,255,.08)\}\
+    .row\{display:flex;gap:8px;flex-wrap:wrap\}\
+    .row > *\{flex:1\}\
+    .totals\{display:grid;grid-template-columns:repeat(4,1fr);gap:10px\}\
+    @media (max-width:860px)\{.totals\{grid-template-columns:1fr 1fr\}\}\
+    .stat\{background:#0b1224;border:1px solid rgba(255,255,255,.08);border-radius:14px;padding:12px\}\
+    .stat b\{display:block;font-size:18px\}\
+    .positive\{color:var(--accent2)\}\
+    .negative\{color:var(--danger)\}\
+    .muted\{color:var(--muted)\}\
+    .footer-note\{margin-top:12px;color:var(--muted);font-size:12px\}\
+    .split-inputs\{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px\}\
+    .split-inputs input\{width:80px\}\
+    .tag\{background:#0b1224;border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:2px 8px;font-size:12px;color:var(--muted)\}\
+    .space\{height:4px\}\
+  </style>\
+</head>\
+<body>\
+  <div class="container">\
+    <div class="header">\
+      <h1>\uc0\u1604 \u1608 \u1581 \u1577  \u1581 \u1587 \u1576 \u1577  \u1575 \u1604 \u1587 \u1601 \u1585  \'97 \u1578 \u1602 \u1575 \u1587 \u1605  \u1575 \u1604 \u1605 \u1589 \u1575 \u1585 \u1610 \u1601 </h1>\
+      <div class="controls">\
+        <span class="pill">\uc0\u1575 \u1604 \u1593 \u1605 \u1604 \u1577 :\
+          <select id="currency"></select>\
+        </span>\
+        <button id="addPersonBtn" title="\uc0\u1573 \u1590 \u1575 \u1601 \u1577  \u1588 \u1582 \u1589 ">+ \u1573 \u1590 \u1575 \u1601 \u1577  \u1588 \u1582 \u1589 </button>\
+        <button class="secondary" id="resetBtn" title="\uc0\u1573 \u1593 \u1575 \u1583 \u1577  \u1575 \u1604 \u1590 \u1576 \u1591 ">\u1573 \u1593 \u1575 \u1583 \u1577  \u1590 \u1576 \u1591 </button>\
+        <button class="secondary" id="exportBtn">\uc0\u1578 \u1589 \u1583 \u1610 \u1585 </button>\
+        <label class="pill" for="importFile">\uc0\u1575 \u1587 \u1578 \u1610 \u1585 \u1575 \u1583  JSON</label>\
+        <input id="importFile" type="file" accept="application/json" style="display:none" />\
+      </div>\
+    </div>\
+\
+    <div class="grid cols-2">\
+      <!-- \uc0\u1575 \u1604 \u1571 \u1588 \u1582 \u1575 \u1589  -->\
+      <section class="card" id="peopleCard">\
+        <div class="section-title">\
+          <h2>\uc0\u1575 \u1604 \u1571 \u1588 \u1582 \u1575 \u1589 </h2>\
+        </div>\
+        <div id="peopleList" class="grid" style="gap:8px"></div>\
+      </section>\
+\
+      <!-- \uc0\u1605 \u1604 \u1582 \u1589  \u1587 \u1585 \u1610 \u1593  -->\
+      <section class="card">\
+        <div class="section-title">\
+          <h2>\uc0\u1575 \u1604 \u1605 \u1604 \u1582 \u1589 </h2>\
+          <span class="tag" id="tripTotalTag">\uc0\u1573 \u1580 \u1605 \u1575 \u1604 \u1610  \u1575 \u1604 \u1585 \u1581 \u1604 \u1577 : \'97</span>\
+        </div>\
+        <div class="totals" id="totals"></div>\
+        <div class="footer-note">\uc0\u1575 \u1604 \u1585 \u1589 \u1610 \u1583  \u1575 \u1604 \u1605 \u1608 \u1580 \u1576  = \u1610 \u1587 \u1578 \u1604 \u1605  | \u1575 \u1604 \u1585 \u1589 \u1610 \u1583  \u1575 \u1604 \u1587 \u1575 \u1604 \u1576  = \u1610 \u1587 \u1583 \u1583 .</div>\
+      </section>\
+    </div>\
+\
+    <div class="space"></div>\
+\
+    <!-- \uc0\u1575 \u1604 \u1605 \u1589 \u1585 \u1608 \u1601 \u1575 \u1578  -->\
+    <section class="card">\
+      <div class="section-title">\
+        <h2>\uc0\u1576 \u1606 \u1608 \u1583  \u1575 \u1604 \u1605 \u1589 \u1585 \u1608 \u1601 \u1575 \u1578 </h2>\
+        <div class="row" style="flex:0 0 auto">\
+          <button id="addExpenseBtn">+ \uc0\u1573 \u1590 \u1575 \u1601 \u1577  \u1576 \u1606 \u1583 </button>\
+        </div>\
+      </div>\
+      <div id="expenseForm" class="row"></div>\
+      <div class="space"></div>\
+      <table>\
+        <thead>\
+          <tr>\
+            <th>\uc0\u1575 \u1604 \u1578 \u1575 \u1585 \u1610 \u1582 </th>\
+            <th>\uc0\u1575 \u1604 \u1608 \u1589 \u1601 /\u1575 \u1604 \u1601 \u1574 \u1577 </th>\
+            <th>\uc0\u1575 \u1604 \u1605 \u1576 \u1604 \u1594 </th>\
+            <th>\uc0\u1605 \u1583 \u1601 \u1608 \u1593  \u1576 \u1608 \u1575 \u1587 \u1591 \u1577 </th>\
+            <th>\uc0\u1570 \u1604 \u1610 \u1577  \u1575 \u1604 \u1578 \u1602 \u1587 \u1610 \u1605 </th>\
+            <th>\uc0\u1571 \u1601 \u1593 \u1575 \u1604 </th>\
+          </tr>\
+        </thead>\
+        <tbody id="expensesTbody"></tbody>\
+        <tfoot>\
+          <tr>\
+            <td colspan="2">\uc0\u1573 \u1580 \u1605 \u1575 \u1604 \u1610  \u1575 \u1604 \u1605 \u1589 \u1585 \u1608 \u1601 \u1575 \u1578 </td>\
+            <td id="expensesTotal">\'97</td>\
+            <td colspan="3"></td>\
+          </tr>\
+        </tfoot>\
+      </table>\
+    </section>\
+\
+    <div class="space"></div>\
+\
+    <!-- \uc0\u1575 \u1604 \u1578 \u1581 \u1608 \u1610 \u1604 \u1575 \u1578 /\u1575 \u1604 \u1605 \u1587 \u1578 \u1585 \u1580 \u1593  -->\
+    <section class="card">\
+      <div class="section-title">\
+        <h2>\uc0\u1575 \u1604 \u1605 \u1583 \u1601 \u1608 \u1593 \u1575 \u1578 /\u1575 \u1604 \u1605 \u1587 \u1578 \u1585 \u1580 \u1593  (\u1578 \u1581 \u1608 \u1610 \u1604 \u1575 \u1578  \u1576 \u1610 \u1606  \u1575 \u1604 \u1571 \u1588 \u1582 \u1575 \u1589 )</h2>\
+        <button id="addTransferBtn">+ \uc0\u1573 \u1590 \u1575 \u1601 \u1577  \u1578 \u1581 \u1608 \u1610 \u1604 </button>\
+      </div>\
+      <div id="transfers"></div>\
+    </section>\
+\
+    <div class="space"></div>\
+\
+    <!-- \uc0\u1575 \u1602 \u1578 \u1585 \u1575 \u1581  \u1575 \u1604 \u1578 \u1587 \u1608 \u1610 \u1577  -->\
+    <section class="card">\
+      <div class="section-title">\
+        <h2>\uc0\u1575 \u1602 \u1578 \u1585 \u1575 \u1581 \u1575 \u1578  \u1575 \u1604 \u1578 \u1587 \u1608 \u1610 \u1577 </h2>\
+        <button class="secondary" id="recalcBtn">\uc0\u1573 \u1593 \u1575 \u1583 \u1577  \u1575 \u1604 \u1581 \u1587 \u1575 \u1576 </button>\
+      </div>\
+      <div id="settlements" class="grid"></div>\
+    </section>\
+\
+    <p class="footer-note">\uc0\u1610 \u1578 \u1605  \u1575 \u1604 \u1581 \u1601 \u1592  \u1578 \u1604 \u1602 \u1575 \u1574 \u1610 \u1611 \u1575  \u1601 \u1610  \u1575 \u1604 \u1605 \u1578 \u1589 \u1601 \u1581  (LocalStorage). \u1610 \u1605 \u1603 \u1606 \u1603  \u1575 \u1604 \u1578 \u1589 \u1583 \u1610 \u1585  \u1603 \u1605 \u1604 \u1601  JSON \u1608 \u1605 \u1588 \u1575 \u1585 \u1603 \u1578 \u1607 .</p>\
+  </div>\
+\
+<script>\
+(function()\{\
+  // ---------- \uc0\u1581 \u1575 \u1604 \u1577  \u1575 \u1604 \u1578 \u1591 \u1576 \u1610 \u1602  ----------\
+  const state = \{\
+    currency: 'SAR',\
+    people: [\
+      \{id: id(), name:'\uc0\u1588 \u1582 \u1589  1', share:1\},\
+      \{id: id(), name:'\uc0\u1588 \u1582 \u1589  2', share:1\},\
+      \{id: id(), name:'\uc0\u1588 \u1582 \u1589  3', share:1\},\
+    ],\
+    expenses: [],\
+    transfers: [], // \{id, fromId, toId, amount, note, date\}\
+  \};\
+\
+  const currencies = ['SAR','USD','EUR','AED','QAR','KWD','BHD'];\
+\
+  // ---------- \uc0\u1571 \u1583 \u1608 \u1575 \u1578  ----------\
+  function id()\{return Math.random().toString(36).slice(2,9)\}\
+  function fmt(n)\{\
+    if(isNaN(n)) return '\'97';\
+    return new Intl.NumberFormat('ar-EG',\{maximumFractionDigits:2\}).format(n);\
+  \}\
+  function save()\{ localStorage.setItem('tripSplitV1', JSON.stringify(state)); \}\
+  function load()\{\
+    const raw = localStorage.getItem('tripSplitV1');\
+    if(!raw) return;\
+    try\{\
+      const s = JSON.parse(raw);\
+      if(s && s.people && s.expenses)\{\
+        Object.assign(state, s);\
+      \}\
+    \}catch(e)\{console.warn('load failed',e)\}\
+  \}\
+\
+  load();\
+\
+  // ---------- \uc0\u1593 \u1606 \u1575 \u1589 \u1585  DOM ----------\
+  const currencySel = document.getElementById('currency');\
+  const peopleList = document.getElementById('peopleList');\
+  const addPersonBtn = document.getElementById('addPersonBtn');\
+  const resetBtn = document.getElementById('resetBtn');\
+  const totalsBox = document.getElementById('totals');\
+  const tripTotalTag = document.getElementById('tripTotalTag');\
+  const addExpenseBtn = document.getElementById('addExpenseBtn');\
+  const expensesTbody = document.getElementById('expensesTbody');\
+  const expensesTotal = document.getElementById('expensesTotal');\
+  const expenseForm = document.getElementById('expenseForm');\
+  const addTransferBtn = document.getElementById('addTransferBtn');\
+  const transfersBox = document.getElementById('transfers');\
+  const recalcBtn = document.getElementById('recalcBtn');\
+  const settlementsBox = document.getElementById('settlements');\
+  const exportBtn = document.getElementById('exportBtn');\
+  const importFile = document.getElementById('importFile');\
+\
+  // ---------- \uc0\u1578 \u1607 \u1610 \u1574 \u1577  ----------\
+  function initCurrency()\{\
+    currencies.forEach(c=>\{\
+      const o=document.createElement('option');\
+      o.value=c;o.textContent=c;currencySel.appendChild(o);\
+    \});\
+    currencySel.value = state.currency;\
+    currencySel.onchange = ()=>\{ state.currency = currencySel.value; render(); save(); \};\
+  \}\
+\
+  function renderPeople()\{\
+    peopleList.innerHTML='';\
+    state.people.forEach(p=>\{\
+      const row = document.createElement('div');\
+      row.className='row';\
+      row.innerHTML = `\
+        <div>\
+          <label>\uc0\u1575 \u1604 \u1575 \u1587 \u1605 </label>\
+          <input value="$\{p.name\}" />\
+        </div>\
+        <div style="max-width:160px">\
+          <label>\uc0\u1608 \u1586 \u1606  \u1575 \u1604 \u1605 \u1588 \u1575 \u1585 \u1603 \u1577 </label>\
+          <input type="number" min="0" step="0.25" value="$\{p.share\}" />\
+        </div>\
+        <div style="flex:0 0 auto;align-self:end">\
+          <button class="danger" title="\uc0\u1581 \u1584 \u1601 ">\u1581 \u1584 \u1601 </button>\
+        </div>\
+      `;\
+      const [nameInp, shareInp, delBtn] = [row.querySelector('input'), row.querySelectorAll('input')[1], row.querySelector('button')];\
+      nameInp.oninput = ()=>\{ p.name = nameInp.value; render(); save(); \};\
+      shareInp.oninput = ()=>\{ p.share = parseFloat(shareInp.value||0); render(); save(); \};\
+      delBtn.onclick = ()=>\{ if(state.people.length<=1) return; removePerson(p.id); \};\
+      peopleList.appendChild(row);\
+    \});\
+  \}\
+\
+  function removePerson(pid)\{\
+    // \uc0\u1605 \u1606 \u1593  \u1601 \u1602 \u1583 \u1575 \u1606  \u1576 \u1610 \u1575 \u1606 \u1575 \u1578 : \u1578 \u1581 \u1608 \u1610 \u1604  \u1575 \u1604 \u1605 \u1589 \u1585 \u1608 \u1601 \u1575 \u1578  \u1575 \u1604 \u1578 \u1610  \u1583 \u1601 \u1593 \u1607 \u1575  \u1607 \u1584 \u1575  \u1575 \u1604 \u1588 \u1582 \u1589  \u1573 \u1604 \u1609  "\u1594 \u1610 \u1585  \u1605 \u1581 \u1583 \u1583 "\
+    state.expenses = state.expenses.map(e=> e.paidBy===pid? \{...e, paidBy:null\}: e);\
+    // \uc0\u1573 \u1586 \u1575 \u1604 \u1577  \u1581 \u1589 \u1589  \u1605 \u1582 \u1589 \u1589 \u1577  \u1573 \u1606  \u1608 \u1580 \u1583 \u1578 \
+    state.expenses = state.expenses.map(e=>\{\
+      if(e.splitMode==='custom' && e.customShares)\{\
+        delete e.customShares[pid];\
+      \}\
+      return e;\
+    \});\
+    // \uc0\u1573 \u1586 \u1575 \u1604 \u1577  \u1575 \u1604 \u1578 \u1581 \u1608 \u1610 \u1604 \u1575 \u1578  \u1575 \u1604 \u1605 \u1578 \u1593 \u1604 \u1602 \u1577  \u1576 \u1607 \
+    state.transfers = state.transfers.filter(t=> t.fromId!==pid && t.toId!==pid);\
+    state.people = state.people.filter(p=>p.id!==pid);\
+    render(); save();\
+  \}\
+\
+  addPersonBtn.onclick = ()=>\{\
+    const n = state.people.length+1;\
+    state.people.push(\{id:id(), name:'\uc0\u1588 \u1582 \u1589  '+n, share:1\});\
+    render(); save();\
+  \};\
+\
+  resetBtn.onclick = ()=>\{\
+    if(confirm('\uc0\u1573 \u1593 \u1575 \u1583 \u1577  \u1590 \u1576 \u1591  \u1603 \u1604  \u1575 \u1604 \u1576 \u1610 \u1575 \u1606 \u1575 \u1578 \u1567 '))\{\
+      localStorage.removeItem('tripSplitV1');\
+      location.reload();\
+    \}\
+  \};\
+\
+  exportBtn.onclick = ()=>\{\
+    const blob = new Blob([JSON.stringify(state,null,2)],\{type:'application/json'\});\
+    const a = document.createElement('a');\
+    a.href = URL.createObjectURL(blob);\
+    a.download = 'trip-expenses.json';\
+    a.click();\
+  \};\
+\
+  importFile.onchange = (e)=>\{\
+    const file = e.target.files[0];\
+    if(!file) return;\
+    const fr = new FileReader();\
+    fr.onload = ()=>\{\
+      try\{\
+        const data = JSON.parse(fr.result);\
+        Object.assign(state, data);\
+        render(); save();\
+      \}catch(err)\{ alert('\uc0\u1605 \u1604 \u1601  \u1594 \u1610 \u1585  \u1589 \u1575 \u1604 \u1581 '); \}\
+    \};\
+    fr.readAsText(file);\
+  \};\
+\
+  // ---------- \uc0\u1605 \u1589 \u1585 \u1608 \u1601 \u1575 \u1578  ----------\
+  function renderExpenseForm()\{\
+    expenseForm.innerHTML = '';\
+    const wrap = document.createElement('div');\
+    wrap.className='row';\
+    wrap.innerHTML = `\
+      <div style="max-width:160px">\
+        <label>\uc0\u1575 \u1604 \u1578 \u1575 \u1585 \u1610 \u1582 </label>\
+        <input type="date" id="expDate" />\
+      </div>\
+      <div>\
+        <label>\uc0\u1575 \u1604 \u1608 \u1589 \u1601 /\u1575 \u1604 \u1601 \u1574 \u1577 </label>\
+        <input id="expDesc" placeholder="\uc0\u1591 \u1610 \u1585 \u1575 \u1606 \u1548  \u1587 \u1603 \u1606 \u1548  \u1591 \u1593 \u1575 \u1605 \'85" />\
+      </div>\
+      <div style="max-width:160px">\
+        <label>\uc0\u1575 \u1604 \u1605 \u1576 \u1604 \u1594  ($\{state.currency\})</label>\
+        <input type="number" step="0.01" id="expAmount" />\
+      </div>\
+      <div style="max-width:220px">\
+        <label>\uc0\u1605 \u1583 \u1601 \u1608 \u1593  \u1576 \u1608 \u1575 \u1587 \u1591 \u1577 </label>\
+        <select id="expPaidBy"></select>\
+      </div>\
+      <div style="max-width:220px">\
+        <label>\uc0\u1570 \u1604 \u1610 \u1577  \u1575 \u1604 \u1578 \u1602 \u1587 \u1610 \u1605 </label>\
+        <select id="expSplit">\
+          <option value="equal">\uc0\u1605 \u1578 \u1587 \u1575 \u1608 \u1610 </option>\
+          <option value="weighted">\uc0\u1581 \u1587 \u1576  \u1575 \u1604 \u1571 \u1608 \u1586 \u1575 \u1606 </option>\
+          <option value="custom">\uc0\u1606 \u1616 \u1587 \u1614 \u1576  \u1605 \u1582 \u1589 \u1589 \u1577 </option>\
+        </select>\
+      </div>\
+      <div id="customSharesBox" style="display:none;flex:1 1 100%"></div>\
+      <div style="flex:0 0 100%;display:flex;gap:8px;justify-content:flex-end">\
+        <button class="secondary" id="clearFormBtn">\uc0\u1578 \u1601 \u1585 \u1610 \u1594 </button>\
+        <button id="createExpenseBtn">\uc0\u1581 \u1601 \u1592  \u1575 \u1604 \u1576 \u1606 \u1583 </button>\
+      </div>\
+    `;\
+\
+    expenseForm.appendChild(wrap);\
+\
+    const paidSel = wrap.querySelector('#expPaidBy');\
+    const splitSel = wrap.querySelector('#expSplit');\
+    const customBox = wrap.querySelector('#customSharesBox');\
+\
+    // \uc0\u1582 \u1610 \u1575 \u1585 \u1575 \u1578  \u1575 \u1604 \u1588 \u1582 \u1589  \u1575 \u1604 \u1583 \u1575 \u1601 \u1593 \
+    const noneOpt = document.createElement('option');\
+    noneOpt.value = '';\
+    noneOpt.textContent = '\'97';\
+    paidSel.appendChild(noneOpt);\
+    state.people.forEach(p=>\{\
+      const o=document.createElement('option');o.value=p.id;o.textContent=p.name;paidSel.appendChild(o);\
+    \});\
+\
+    splitSel.onchange = ()=>\{\
+      customBox.style.display = splitSel.value==='custom'? 'block':'none';\
+      renderCustomShares(customBox, \{\});\
+    \};\
+\
+    wrap.querySelector('#clearFormBtn').onclick = ()=> renderExpenseForm();\
+    wrap.querySelector('#createExpenseBtn').onclick = ()=>\{\
+      const date = wrap.querySelector('#expDate').value || new Date().toISOString().slice(0,10);\
+      const desc = wrap.querySelector('#expDesc').value?.trim() || '\'97';\
+      const amount = parseFloat(wrap.querySelector('#expAmount').value||0);\
+      const paidBy = paidSel.value || null;\
+      const splitMode = splitSel.value;\
+      if(!amount || amount<=0)\{ alert('\uc0\u1571 \u1583 \u1582 \u1604  \u1605 \u1576 \u1604 \u1594 \u1611 \u1575  \u1589 \u1581 \u1610 \u1581 \u1611 \u1575 '); return; \}\
+      let customShares = null;\
+      if(splitMode==='custom')\{\
+        customShares = \{\};\
+        customBox.querySelectorAll('input[data-pid]').forEach(inp=>\{\
+          const pid = inp.getAttribute('data-pid');\
+          const v = parseFloat(inp.value||0);\
+          if(v>0) customShares[pid]=v;\
+        \});\
+        const sum = Object.values(customShares).reduce((a,b)=>a+b,0);\
+        if(sum<=0)\{ alert('\uc0\u1571 \u1583 \u1582 \u1604  \u1606 \u1587 \u1576 \u1611 \u1575  \u1605 \u1582 \u1589 \u1589 \u1577 '); return; \}\
+      \}\
+      state.expenses.push(\{id:id(), date, desc, amount, paidBy, splitMode, customShares\});\
+      render(); save();\
+      // \uc0\u1573 \u1593 \u1575 \u1583 \u1577  \u1590 \u1576 \u1591  \u1575 \u1604 \u1606 \u1605 \u1608 \u1584 \u1580 \
+      renderExpenseForm();\
+    \};\
+  \}\
+\
+  function renderCustomShares(container, init)\{\
+    container.innerHTML = '<label>\uc0\u1575 \u1604 \u1606 \u1616 \u1587 \u1614 \u1576  \u1575 \u1604 \u1605 \u1582 \u1589 \u1589 \u1577  (\u1575 \u1604 \u1605 \u1580 \u1605 \u1608 \u1593  = 100%)</label>';\
+    const box = document.createElement('div'); box.className='split-inputs';\
+    let totalInit = 0;\
+    state.people.forEach(p=>\{ totalInit += (init?.[p.id]||0); \});\
+    state.people.forEach(p=>\{\
+      const val = init?.[p.id] ?? (totalInit>0?0:Number((100/state.people.length).toFixed(2)));\
+      const w = document.createElement('div');\
+      w.innerHTML = `<small class="muted">$\{p.name\}</small><br/><input type="number" min="0" max="100" step="0.1" value="$\{val\}" data-pid="$\{p.id\}" />`;\
+      box.appendChild(w);\
+    \});\
+    container.appendChild(box);\
+  \}\
+\
+  function renderExpensesTable()\{\
+    expensesTbody.innerHTML='';\
+    let total = 0;\
+    state.expenses.forEach(e=>\{\
+      total += e.amount;\
+      const tr = document.createElement('tr');\
+      const paidName = state.people.find(p=>p.id===e.paidBy)?.name || '\'97';\
+      const splitLabel = e.splitMode==='equal'? '\uc0\u1605 \u1578 \u1587 \u1575 \u1608 \u1610 ' : e.splitMode==='weighted'? '\u1581 \u1587 \u1576  \u1575 \u1604 \u1571 \u1608 \u1586 \u1575 \u1606 ' : '\u1606 \u1616 \u1587 \u1614 \u1576  \u1605 \u1582 \u1589 \u1589 \u1577 ';\
+      tr.innerHTML = `\
+        <td>$\{e.date||'\'97'\}</td>\
+        <td>$\{e.desc||'\'97'\}</td>\
+        <td>$\{fmt(e.amount)\} $\{state.currency\}</td>\
+        <td><span class="badge">$\{paidName\}</span></td>\
+        <td>$\{splitLabel\}</td>\
+        <td>\
+          <button class="secondary" data-act="edit">\uc0\u1578 \u1593 \u1583 \u1610 \u1604 </button>\
+          <button class="danger" data-act="del">\uc0\u1581 \u1584 \u1601 </button>\
+        </td>\
+      `;\
+      tr.querySelector('[data-act="del"]').onclick = ()=>\{\
+        if(confirm('\uc0\u1581 \u1584 \u1601  \u1607 \u1584 \u1575  \u1575 \u1604 \u1576 \u1606 \u1583 \u1567 '))\{\
+          state.expenses = state.expenses.filter(x=>x.id!==e.id); render(); save();\
+        \}\
+      \};\
+      tr.querySelector('[data-act="edit"]').onclick = ()=> editExpense(e);\
+      expensesTbody.appendChild(tr);\
+    \});\
+    expensesTotal.textContent = fmt(total)+' '+state.currency;\
+  \}\
+\
+  function editExpense(e)\{\
+    // \uc0\u1605 \u1604 \u1571  \u1575 \u1604 \u1606 \u1605 \u1608 \u1584 \u1580  \u1576 \u1575 \u1604 \u1602 \u1610 \u1605  \u1575 \u1604 \u1581 \u1575 \u1604 \u1610 \u1577 \
+    renderExpenseForm();\
+    const d = document.getElementById('expDate');\
+    const desc = document.getElementById('expDesc');\
+    const amt = document.getElementById('expAmount');\
+    const paidSel = document.getElementById('expPaidBy');\
+    const splitSel = document.getElementById('expSplit');\
+    const customBox = document.getElementById('customSharesBox');\
+    d.value = e.date; desc.value = e.desc; amt.value = e.amount; paidSel.value = e.paidBy || '';\
+    splitSel.value = e.splitMode;\
+    if(e.splitMode==='custom')\{\
+      customBox.style.display='block';\
+      renderCustomShares(customBox, e.customShares||\{\});\
+    \}\
+    // \uc0\u1575 \u1587 \u1578 \u1576 \u1583 \u1575 \u1604  \u1586 \u1585  \u1575 \u1604 \u1581 \u1601 \u1592  \u1576 \u1586 \u1585  \u1578 \u1581 \u1583 \u1610 \u1579 \
+    const createBtn = document.getElementById('createExpenseBtn');\
+    createBtn.textContent = '\uc0\u1578 \u1581 \u1583 \u1610 \u1579 ';\
+    createBtn.onclick = ()=>\{\
+      const newE = \{\
+        ...e,\
+        date: d.value || e.date,\
+        desc: desc.value?.trim()||'\'97',\
+        amount: parseFloat(amt.value||0),\
+        paidBy: paidSel.value||null,\
+        splitMode: splitSel.value,\
+        customShares: null,\
+      \};\
+      if(!newE.amount || newE.amount<=0)\{ alert('\uc0\u1571 \u1583 \u1582 \u1604  \u1605 \u1576 \u1604 \u1594 \u1611 \u1575  \u1589 \u1581 \u1610 \u1581 \u1611 \u1575 '); return; \}\
+      if(newE.splitMode==='custom')\{\
+        const shares = \{\};\
+        customBox.querySelectorAll('input[data-pid]').forEach(inp=>\{\
+          const pid = inp.getAttribute('data-pid');\
+          const v = parseFloat(inp.value||0);\
+          if(v>0) shares[pid]=v;\
+        \});\
+        const sum = Object.values(shares).reduce((a,b)=>a+b,0);\
+        if(sum<=0)\{ alert('\uc0\u1571 \u1583 \u1582 \u1604  \u1606 \u1587 \u1576 \u1611 \u1575  \u1605 \u1582 \u1589 \u1589 \u1577 '); return; \}\
+        newE.customShares = shares;\
+      \}\
+      state.expenses = state.expenses.map(x=> x.id===e.id? newE: x);\
+      render(); save();\
+      renderExpenseForm();\
+    \};\
+  \}\
+\
+  // ---------- \uc0\u1575 \u1604 \u1578 \u1581 \u1608 \u1610 \u1604 \u1575 \u1578  (\u1605 \u1583 \u1601 \u1608 \u1593 \u1575 \u1578 /\u1605 \u1587 \u1578 \u1585 \u1580 \u1593 ) ----------\
+  addTransferBtn.onclick = ()=>\{\
+    const t = \{id:id(), fromId:null, toId:null, amount:0, note:'', date:new Date().toISOString().slice(0,10)\};\
+    state.transfers.push(t); render(); save();\
+  \};\
+\
+  function renderTransfers()\{\
+    transfersBox.innerHTML='';\
+    if(state.transfers.length===0)\{\
+      const p = document.createElement('p'); p.className='muted'; p.textContent='\uc0\u1604 \u1575  \u1578 \u1608 \u1580 \u1583  \u1578 \u1581 \u1608 \u1610 \u1604 \u1575 \u1578  \u1576 \u1593 \u1583 . \u1575 \u1587 \u1578 \u1582 \u1583 \u1605  "+ \u1573 \u1590 \u1575 \u1601 \u1577  \u1578 \u1581 \u1608 \u1610 \u1604 " \u1604 \u1573 \u1583 \u1585 \u1575 \u1580  \u1605 \u1576 \u1604 \u1594  \u1605 \u1587 \u1578 \u1585 \u1580 \u1593 /\u1605 \u1583 \u1601 \u1608 \u1593 \u1575 \u1578  \u1576 \u1610 \u1606  \u1575 \u1604 \u1571 \u1588 \u1582 \u1575 \u1589 .'; transfersBox.appendChild(p); return;\
+    \}\
+    state.transfers.forEach(t=>\{\
+      const row = document.createElement('div'); row.className='row';\
+      row.innerHTML = `\
+        <div style="max-width:170px">\
+          <label>\uc0\u1575 \u1604 \u1578 \u1575 \u1585 \u1610 \u1582 </label>\
+          <input type="date" />\
+        </div>\
+        <div>\
+          <label>\uc0\u1605 \u1606 </label>\
+          <select class="from"></select>\
+        </div>\
+        <div>\
+          <label>\uc0\u1573 \u1604 \u1609 </label>\
+          <select class="to"></select>\
+        </div>\
+        <div style="max-width:170px">\
+          <label>\uc0\u1575 \u1604 \u1605 \u1576 \u1604 \u1594  ($\{state.currency\})</label>\
+          <input type="number" step="0.01" />\
+        </div>\
+        <div>\
+          <label>\uc0\u1605 \u1604 \u1575 \u1581 \u1592 \u1577 </label>\
+          <input placeholder="\uc0\u1605 \u1587 \u1578 \u1585 \u1580 \u1593 /\u1578 \u1587 \u1608 \u1610 \u1577 \'85" />\
+        </div>\
+        <div style="flex:0 0 auto;align-self:end">\
+          <button class="danger">\uc0\u1581 \u1584 \u1601 </button>\
+        </div>\
+      `;\
+      const date=row.querySelector('input[type=date]');\
+      const from=row.querySelector('select.from');\
+      const to=row.querySelector('select.to');\
+      const amount=row.querySelectorAll('input[type=number]')[0];\
+      const note=row.querySelectorAll('input[type=text],input[placeholder]')[0];\
+      date.value=t.date||'';\
+      // populate selects\
+      const optNone = (txt)=>\{const o=document.createElement('option');o.value='';o.textContent=txt;return o;\}\
+      from.appendChild(optNone('\'97'));\
+      to.appendChild(optNone('\'97'));\
+      state.people.forEach(p=>\{\
+        const o1=document.createElement('option');o1.value=p.id;o1.textContent=p.name;from.appendChild(o1);\
+        const o2=document.createElement('option');o2.value=p.id;o2.textContent=p.name;to.appendChild(o2);\
+      \});\
+      from.value=t.fromId||''; to.value=t.toId||''; amount.value=t.amount||0; note.value=t.note||'';\
+      date.onchange=()=>\{t.date=date.value; save();\}\
+      from.onchange=()=>\{t.fromId=from.value||null; save(); render();\}\
+      to.onchange=()=>\{t.toId=to.value||null; save(); render();\}\
+      amount.oninput=()=>\{t.amount=parseFloat(amount.value||0); save(); render();\}\
+      note.oninput=()=>\{t.note=note.value; save();\}\
+      row.querySelector('button.danger').onclick=()=>\{ state.transfers = state.transfers.filter(x=>x.id!==t.id); render(); save(); \};\
+      transfersBox.appendChild(row);\
+    \});\
+  \}\
+\
+  // ---------- \uc0\u1575 \u1604 \u1581 \u1587 \u1575 \u1576 \u1575 \u1578  ----------\
+  function compute()\{\
+    const weightsTotal = state.people.reduce((a,p)=>a+(p.share||0),0) || 1;\
+    const balances = Object.fromEntries(state.people.map(p=>[p.id,0]));\
+    let grand = 0;\
+\
+    // \uc0\u1605 \u1589 \u1585 \u1608 \u1601 \u1575 \u1578  -> \u1578 \u1578 \u1581 \u1608 \u1604  \u1604 \u1605 \u1591 \u1575 \u1604 \u1576 \u1575 \u1578  \u1593 \u1604 \u1609  \u1575 \u1604 \u1580 \u1605 \u1610 \u1593  \u1581 \u1587 \u1576  \u1570 \u1604 \u1610 \u1577  \u1575 \u1604 \u1578 \u1602 \u1587 \u1610 \u1605 \
+    state.expenses.forEach(e=>\{\
+      grand += e.amount;\
+      const paidBy = e.paidBy; // \uc0\u1602 \u1583  \u1610 \u1603 \u1608 \u1606  null\
+      const consumers = state.people.map(p=>p.id);\
+      if(e.splitMode==='equal')\{\
+        const each = e.amount / consumers.length;\
+        consumers.forEach(pid=>\{ balances[pid] -= each; \});\
+      \} else if(e.splitMode==='weighted')\{\
+        state.people.forEach(p=>\{\
+          const share = (p.share||0)/weightsTotal;\
+          const due = e.amount * share;\
+          balances[p.id] -= due;\
+        \});\
+      \} else if(e.splitMode==='custom' && e.customShares)\{\
+        const sum = Object.values(e.customShares).reduce((a,b)=>a+b,0) || 1;\
+        state.people.forEach(p=>\{\
+          const ratio = (e.customShares[p.id]||0)/sum;\
+          const due = e.amount * ratio;\
+          balances[p.id] -= due;\
+        \});\
+      \}\
+      if(paidBy)\{ balances[paidBy] += e.amount; \}\
+    \});\
+\
+    // \uc0\u1575 \u1604 \u1578 \u1581 \u1608 \u1610 \u1604 \u1575 \u1578  (\u1605 \u1606  \u1610 \u1583 \u1601 \u1593  \u1573 \u1604 \u1609  \u1605 \u1606 ) \u1578 \u1586 \u1610 \u1583  \u1585 \u1589 \u1610 \u1583  \u1575 \u1604 \u1605 \u1587 \u1578 \u1604 \u1605  \u1608 \u1578 \u1602 \u1604 \u1604  \u1585 \u1589 \u1610 \u1583  \u1575 \u1604 \u1583 \u1575 \u1601 \u1593 \
+    state.transfers.forEach(t=>\{\
+      if(!t.fromId || !t.toId || !t.amount) return;\
+      balances[t.fromId] -= t.amount;\
+      balances[t.toId] += t.amount;\
+    \});\
+\
+    return \{grand, balances\};\
+  \}\
+\
+  function renderSummary()\{\
+    const \{grand, balances\} = compute();\
+    tripTotalTag.textContent = `\uc0\u1573 \u1580 \u1605 \u1575 \u1604 \u1610  \u1575 \u1604 \u1585 \u1581 \u1604 \u1577 : $\{fmt(grand)\} $\{state.currency\}`;\
+    totalsBox.innerHTML='';\
+    state.people.forEach(p=>\{\
+      const v = balances[p.id]||0;\
+      const div = document.createElement('div'); div.className='stat';\
+      div.innerHTML = `<label class="muted">$\{p.name\}</label><b class="$\{v>=0?'positive':'negative'\}">$\{fmt(v)\} $\{state.currency\}</b>`;\
+      totalsBox.appendChild(div);\
+    \});\
+  \}\
+\
+  function renderSettlements()\{\
+    settlementsBox.innerHTML='';\
+    const \{balances\} = compute();\
+    const creditors = []; // \uc0\u1610 \u1587 \u1578 \u1604 \u1605 \u1608 \u1606 \
+    const debtors = [];   // \uc0\u1610 \u1587 \u1583 \u1583 \u1608 \u1606 \
+    state.people.forEach(p=>\{\
+      const v = +(balances[p.id]||0).toFixed(2);\
+      if(v>0) creditors.push(\{pid:p.id,name:p.name,amount:v\});\
+      else if(v<0) debtors.push(\{pid:p.id,name:p.name,amount:-v\});\
+    \});\
+    creditors.sort((a,b)=>b.amount-a.amount);\
+    debtors.sort((a,b)=>b.amount-a.amount);\
+\
+    const items = [];\
+    let i=0,j=0;\
+    while(i<debtors.length && j<creditors.length)\{\
+      const d = debtors[i];\
+      const c = creditors[j];\
+      const pay = Math.min(d.amount, c.amount);\
+      if(pay>0)\{\
+        items.push(`$\{d.name\} \uc0\u1610 \u1583 \u1601 \u1593  $\{fmt(pay)\} $\{state.currency\} \u1573 \u1604 \u1609  $\{c.name\}`);\
+        d.amount = +(d.amount - pay).toFixed(2);\
+        c.amount = +(c.amount - pay).toFixed(2);\
+      \}\
+      if(d.amount<=0) i++;\
+      if(c.amount<=0) j++;\
+    \}\
+\
+    if(items.length===0)\{\
+      const p = document.createElement('p'); p.className='muted'; p.textContent='\uc0\u1604 \u1575  \u1578 \u1608 \u1580 \u1583  \u1605 \u1576 \u1575 \u1604 \u1594  \u1605 \u1587 \u1578 \u1581 \u1602 \u1577  \u1576 \u1593 \u1583  \u1575 \u1604 \u1578 \u1581 \u1608 \u1610 \u1604 \u1575 \u1578  \u1575 \u1604 \u1581 \u1575 \u1604 \u1610 \u1577 .'; settlementsBox.appendChild(p); return;\
+    \}\
+    items.forEach(line=>\{\
+      const c = document.createElement('div'); c.className='stat'; c.textContent=line; settlementsBox.appendChild(c);\
+    \});\
+  \}\
+\
+  // ---------- \uc0\u1585 \u1606 \u1583 \u1585  \u1588 \u1575 \u1605 \u1604  ----------\
+  function render()\{\
+    initCurrency();\
+    renderPeople();\
+    renderExpenseForm();\
+    renderExpensesTable();\
+    renderSummary();\
+    renderTransfers();\
+    renderSettlements();\
+    save();\
+  \}\
+\
+  recalcBtn.onclick = render;\
+  addExpenseBtn.onclick = ()=>\{\
+    document.getElementById('expDesc')?.focus();\
+  \};\
+\
+  // \uc0\u1576 \u1583 \u1575 \u1610 \u1577 \
+  render();\
+\})();\
+</script>\
+</body>\
+</html>\
+}
